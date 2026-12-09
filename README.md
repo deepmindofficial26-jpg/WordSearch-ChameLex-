@@ -130,10 +130,12 @@ WordSearchChameLex/
     └── benchmark_ws.cpp
 ```
 
-## Development status
+License
 
-Arsip ini merupakan source project yang dapat dikembangkan dan diuji. Dokumentasi ini tidak menyatakan adanya rilis stabil resmi: arsip tidak menyertakan file penanda stable, matriks platform yang tervalidasi, atau hasil benchmark lintas perangkat. Jalankan test extractor/helper dan benchmark pada target deployment sebelum menetapkan status produksi.
+This project is licensed under the MIT License.
 
-## License
+Copyright (c) 2026 DeepMindOfficial26
 
-Arsip WordSearchChameLex yang diberikan tidak menyertakan file lisensi. Penggunaan ulang dan distribusi perlu mengikuti ketentuan pemilik/pembuat source; dokumentasi ini tidak menetapkan lisensi baru.
+See the "LICENSE" (LICENSE) file for the complete license text.
+
+You are permitted to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, subject to the conditions stated in the MIT License.
